@@ -1,0 +1,5 @@
+name: "@minoo/opkg"
+version: 0.1.0
+description: Cross-platform AI agent config package manager — when and how to use opkg
+keywords: [opkg, openpackage, skill, ai-config]
+license: MIT
